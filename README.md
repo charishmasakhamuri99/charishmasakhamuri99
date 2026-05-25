@@ -14,15 +14,15 @@ I am an Electronics and Communication Engineering student passionate about **VLS
 - 🔹 Hands-on with Verilog & SystemVerilog
 - 🔹 Interested in RTL Design, Functional Verification & Semiconductor Technology
 - 🔹 Currently pursuing ECE at Aditya Engineering College
-- 🔹 CGPA: 9.23
+  
 
----
 
 ## 🛠 Technical Skills
 
 ### Languages
 - Verilog
 - SystemVerilog
+- UVM
 - C
 - Python
 
@@ -43,20 +43,27 @@ I am an Electronics and Communication Engineering student passionate about **VLS
 
 ## 📌 Projects
 
-### 🔹 Universal Testbench (I-SHIP)
-- Built reusable testbench architecture
-- Same testbench works across multiple designs
-- Simplified verification workflow
+### 🔹 Systolic Array Hardware Accelerator
+- Designed a Systolic Array-based hardware accelerator for parallel matrix computation
+- Implemented processing elements for efficient multiply-accumulate (MAC) operations
+- Optimized data flow for high-speed computation and reduced latency
+- Applied hardware acceleration concepts for AI/ML and signal processing applications
+- Verified design functionality using simulation tools
 
-### 🔹 Saline Monitoring Alarm System
-- Alert system for hospital saline threshold detection
-- Real-time monitoring application
+### 🔹 32-bit ALU Integrated with RAM, Control Unit & Program Counter
+- Designed and implemented a complete 32-bit processor subsystem using Verilog
+- Integrated Arithmetic Logic Unit (ALU), RAM, Control Unit, and Program Counter modules
+- Supported arithmetic, logical, and memory operations through opcode-based instruction execution
+- Implemented sequential instruction flow using Program Counter logic
+- Verified functionality through simulation and testbench validation
 
-### 🔹 Air Pollution Awareness Project
-- Studied pollution causes from automobiles & industries
-- Conducted awareness initiatives
+### 🔹 Universal Testbench Architecture
+- Developed a reusable Universal Testbench in SystemVerilog for efficient functional verification
+- Designed common verification components to support multiple DUTs without modifying testbench structure
+- Improved debugging efficiency and reduced verification effort through modular architecture
+- Implemented stimulus generation, monitoring, checking, and result validation
 
----
+
 
 ## 🏆 Certifications
 - Cadence Verilog Language and Applications
@@ -64,23 +71,12 @@ I am an Electronics and Communication Engineering student passionate about **VLS
 - Digital IC Design Fundamentals
 - Semiconductor 101
 - Behavioral Modeling with Verilog-AMS
-- Python Programming (Red Hat)
-- Programming Essentials in C (Cisco)
-- FPGA Development Courses (LinkedIn Learning)
 
----
-
-## 🏅 Achievements
-- 🥉 Secured 3rd Rank in 3rd Semester
-- 📚 95.7% in Intermediate
-- 🎓 Strong academic performance
-
----
 
 ## 📫 Connect With Me
 
 <p align="left">
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://www.linkedin.com/in/charishmasakhamuri/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
 <a href="mailto:sakhamuricharishma99@gmail.com"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail" /></a>
 </p>
 
