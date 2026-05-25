@@ -66,7 +66,7 @@ I am an Electronics and Communication Engineering student passionate about **VLS
 ## 📂 Featured Repositories
 
 - [32-bit ALU Integrated Processor](https://github.com/charishmasakhamuri99/32-bit-ALU-with-RAM-PC-CU)
-- [Universal Testbench Architecture]((https://github.com/charishmasakhamuri99/Universal-Testbench))
+- [Universal Testbench Architecture](https://github.com/charishmasakhamuri99/Universal-Testbench)
 - [Systolic Array Hardware Accelerator](https://github.com/charishmasakhamuri99/Systolic-hardware-Accelerator)
 
 
