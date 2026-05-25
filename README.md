@@ -63,6 +63,11 @@ I am an Electronics and Communication Engineering student passionate about **VLS
 - Improved debugging efficiency and reduced verification effort through modular architecture
 - Implemented stimulus generation, monitoring, checking, and result validation
 
+## 📂 Featured Repositories
+
+- [32-bit ALU Integrated Processor](https://github.com/charishmasakhamuri99/32-bit-ALU-with-RAM-PC-CU)
+- [Universal Testbench Architecture]((https://github.com/charishmasakhamuri99/Universal-Testbench))
+- [Systolic Array Hardware Accelerator](https://github.com/charishmasakhamuri99/Systolic-hardware-Accelerator)
 
 
 ## 🏆 Certifications
