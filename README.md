@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Charishma 
 
-<!--
-**charishmasakhamuri99/charishmasakhamuri99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring VLSI Engineer | Electronics Engineering Student
 
-Here are some ideas to get you started:
+## Skills
+- Verilog
+- Digital Design
+- VLSI
+- AXI / APB Protocols
+- PCIe Basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 32-bit ALU Design in Verilog
+- AXI Stream Interface Implementation
+- RAM Integrated ALU Design
+
+## Internship
+VLSI Intern at Technical Hub
+
+## Connect with me
+LinkedIn: https://www.linkedin.com/in/charishmasakhamuri/
+Email: your email
